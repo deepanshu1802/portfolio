@@ -1,0 +1,255 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  transition: all 0.2s ease;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f9fafb;
+  color: #111;
+}
+
+/* NAV */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+  background: white;
+  border-bottom: 1px solid #eee;
+  position: sticky;
+  top: 0;
+}
+
+nav ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+}
+
+a:hover {
+  opacity: 0.7;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 120px 20px 80px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  font-weight: 600;
+}
+
+.hero p {
+  margin-top: 12px;
+  margin-bottom: 25px;   
+  color: #666;
+}
+
+.hero button {
+  margin-top: 10px;
+}
+
+/* SECTION */
+.section {
+  padding: 100px 20px;
+  max-width: 1100px;
+  margin: auto;
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 30px;
+}
+
+/* ABOUT */
+.about-text {
+  max-width: 600px;
+  margin: auto;
+  color: #555;
+}
+
+.skills {
+  margin-top: 20px;
+}
+
+.skills span {
+  background: #f1f1f1;
+  padding: 8px 16px;
+  margin: 6px;
+  border-radius: 999px;
+}
+
+/* EXPERIENCE FIX */
+.experience-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* PROJECTS */
+.project-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 20px;
+  width: 260px;
+  border-radius: 12px;
+  border: 1px solid #eee;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.card p {
+  color: #555;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* BUTTON */
+button {
+  padding: 12px 22px;
+  font-weight: 500;
+  border-radius: 8px;
+  background: #111;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #333;
+}
+
+/* CONTACT */
+.contact-links {
+  margin-bottom: 20px;
+}
+
+.contact-links a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #111;
+}
+
+/* FORM */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 320px;
+  margin: auto;
+}
+
+input, textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+/* DARK MODE */
+.dark {
+  background: #121212;
+  color: white;
+}
+
+.dark nav {
+  background: #1a1a1a;
+}
+
+.dark .card {
+  background: #1e1e1e;
+  border: 1px solid #333;
+}
+
+.dark .skills span {
+  background: #2a2a2a;
+  color: white;
+}
+
+.dark .contact-links a {
+  color: white;
+}  
+
+.dark nav a {
+  color: #e5e5e5;   
+}
+
+.dark nav a:hover {
+  color: #ffffff;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  /* NAVBAR */
+  nav {
+    padding: 15px 20px;
+  }
+
+  nav ul {
+    gap: 15px;
+    font-size: 14px;
+  }
+
+  /* HERO */
+  .hero {
+    padding: 80px 20px 50px;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+
+  /* SECTION */
+  .section {
+    padding: 60px 15px;
+  }
+
+  /* SKILLS */
+  .skills span {
+    font-size: 12px;
+    padding: 6px 12px;
+  }
+
+  /* CARDS */
+  .card {
+    width: 100%;   
+    max-width: 320px;
+  }
+
+  /* FORM */
+  form {
+    width: 100%;
+  }
+
+}
