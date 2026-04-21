@@ -253,3 +253,49 @@ input, textarea {
   }
 
 }
+/* HAMBURGER HIDE (desktop) */
+#menuToggle {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+  nav {
+    padding: 15px 20px;
+  }
+
+  /* show hamburger */
+  #menuToggle {
+    display: block;
+  }
+
+  /* hide menu initially */
+  nav ul {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: white;
+    flex-direction: column;
+    width: 200px;
+    display: none;
+    padding: 20px;
+    border: 1px solid #eee;
+  }
+
+  /* show when active */
+  nav ul.active {
+    display: flex;
+  }
+
+  nav ul li {
+    margin: 10px 0;
+  }
+
+  /* dark mode */
+  .dark nav ul {
+    background: #1a1a1a;
+  }
+}

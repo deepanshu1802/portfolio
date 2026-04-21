@@ -47,3 +47,10 @@ document.getElementById("contactForm").addEventListener("submit", function(e) {
 
   document.getElementById("contactForm").reset();
 });
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", () => {
+  navLinks.classList.toggle("active");
+});
